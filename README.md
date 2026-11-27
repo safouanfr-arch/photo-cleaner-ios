@@ -1,5 +1,7 @@
 # PhotoCleaner
 
+[![iOS build](https://github.com/safouanfr-arch/photo-cleaner-ios/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/safouanfr-arch/photo-cleaner-ios/actions/workflows/build.yml)
+
 An iOS app that helps you review a photo library and decide which shots to keep. It groups bursts and visually similar photos, and ranks candidates using image quality cues.
 
 ## How it works
